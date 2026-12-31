@@ -1,0 +1,17 @@
+name = "SJDiamond"
+version = "2.1.0"
+defaultTargets = []
+# The project files have no `module` header.  Without this option Lake repeats one warning per import
+# along every import chain, and the log grows beyond any memory limit.
+allowNonModules = true
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.0"
+
